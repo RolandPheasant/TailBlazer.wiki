@@ -1,5 +1,3 @@
-#Tail Blazer v0.6
-
 I have just published a new release of Tail Blazer - get the latest from  [github releases](https://github.com/RolandPheasant/TailBlazer/releases).  or alternatively get the latest from [chocolatey](https://chocolatey.org/packages/tailblazer).
 
 Before going into anything new, I would like to take the opportunity to give a big thanks to the open source community for these two excellent pull requests
