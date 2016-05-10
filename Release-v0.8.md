@@ -1,4 +1,4 @@
-If you are not already familiar with Tail Blazer, it is a file tail utility which has been designed to be stylish, simple and intuitive. For details about it's functionality see [GitHub Home Page](https://github.com/RolandPheasant/TailBlazer)
+If you are not already familiar with Tail Blazer, it is a file tail utility which has been designed to be stylish, simple and intuitive. For details about it's functionality or how to download it see [GitHub Home Page](https://github.com/RolandPheasant/TailBlazer)
 
 There are 3 main areas of focus for this release:
 
