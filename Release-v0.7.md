@@ -1,5 +1,3 @@
-#Tail Blazer v0.7
-
 It is not long since the previous version of Tail Blazer was released but I have decided to do another release because I have just completed what is probably the most requested feature - custom colours.  But as ever I never like to under deliver so I thought I would go the extra mile and enable a very rich means of custom colouring and row indication.
 
 Before I outline the new features, you can download the release from either of the following
