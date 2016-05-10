@@ -20,4 +20,8 @@ Also when the app is exited, it will be re-opened exactly as it was closed.
 
 ## Clear and Unclear
 
+You are a developer and you want to debug what happens when you push a button on the app you are monitoring. If you do not care what has happened before pressing the button and want to de-clutter what Tail Blazer is displaying you can use the clear button to remove all previous data.
+
 ![Clear and Unclear](https://github.com/RolandPheasant/TailBlazer/blob/master/Images/Release%20v0.8/ClearAndUnclear.gif)
+
+If however you want to show all data again there is the corresponding un-clear function
