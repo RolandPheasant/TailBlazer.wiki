@@ -18,5 +18,5 @@ Previously the filters in Tail Blazer have been based on the idea of matching te
 
 ![Exclusion Filters](https://github.com/RolandPheasant/TailBlazer/blob/master/Images/Release%20v0.9/Exlusion%20Filters.gif)
 
-To download this release go to [Release](https://github.com/RolandPheasant/TailBlazer/releases)
+To download this release go to [Releases](https://github.com/RolandPheasant/TailBlazer/releases)
 
