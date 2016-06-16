@@ -14,7 +14,7 @@ Many people have asked for the function to search and highlight options globally
 
 ## Exclusion Filters
 
-Previously the filters in Tail Blazer have been based on the idea of matching text. A new option to been added to allow excluding text. To do this type a minus "-" symbol before the work you want to exclude. Again you can choose whether the exclusion should be applied locally or to all files.
+Previously the filters in Tail Blazer have been based on the idea of matching text. A new option to been added to allow excluding text. To do this type a minus "-" symbol before the text you want to exclude. Again you can choose whether the exclusion should be applied locally or to all files.
 
 ![Exclusion Filters](https://github.com/RolandPheasant/TailBlazer/blob/master/Images/Release%20v0.9/Exlusion%20Filters.gif)
 
